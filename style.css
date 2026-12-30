@@ -1,0 +1,11 @@
+body{max-width:44rem;margin:auto;padding:2rem 6%;font:1.07rem/1.65 system-ui,sans-serif;color:#21364b;background:#fafbf8}
+nav,footer{font-size:.92rem;padding:1.2rem 0;border-block:1px solid #cedad9}
+nav{display:flex;flex-wrap:wrap;gap:1rem}
+nav a:first-child{margin-right:auto;font-weight:750}
+a{color:#10665e;text-underline-offset:.2em}
+main{margin:4rem 0}
+h1,h2{line-height:1.14;letter-spacing:-.03em;color:#142e48}
+h1{font-size:clamp(2rem,7vw,3.8rem);margin-bottom:1.2rem}
+h1+p{font:1.4rem/1.5 Georgia,serif;color:#10665e}
+h2{font-size:1.34rem;margin:2.4rem 0 .4rem}
+p{margin:.65rem 0}
